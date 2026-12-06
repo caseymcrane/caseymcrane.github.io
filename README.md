@@ -43,6 +43,11 @@ Z. Ghanem, **C. Crane**, J. Liu
 *Journal of Fixed Point Theory and Applications* 26 (2024), article 57.
 [arXiv](https://arxiv.org/abs/2404.13495) [DOI](https://doi.org/10.1007/s11784-024-01133-8)
 
+"**Global Hopf bifurcation and symmetric periodic solutions in multi-agent systems with pseudoneutral memory**"
+**C. Crane**
+To appear in *SIAM Journal on Applied Dynamical Systems*.
+[arXiv](https://arxiv.org/abs/2604.20740) [PDF](pseudoneutral.pdf)
+
 ### Under review / in revision
 
 "**Trust as hysteresis: analytically tractable strategies for the iterated prisoner's dilemma**"
@@ -50,18 +55,13 @@ Z. Ghanem, **C. Crane**, J. Liu
 Submitted to *Journal of Theoretical Biology*.
 [PDF](trust-hysteresis-ipd.pdf)
 
-"**Global Hopf bifurcation and symmetric periodic solutions in multi-agent systems with pseudoneutral memory**"
-**C. Crane**
-In revision at *SIADS*.
-[arXiv](https://arxiv.org/abs/2604.20740) [PDF](pseudoneutral.pdf)
-
 "**Unbounded Branches of Non-Radial Solutions to Semilinear Elliptic Systems on a Unit Ball in R3 and Their Patterns**"
 **C. Crane**, Z. Ghanem
 [arXiv](https://arxiv.org/abs/2512.14957)
 
 "**Global Bifurcation of Non-Radial Solutions for Symmetric Sub-linear Elliptic Systems on the Planar Unit Disc**"
 Z. Ghanem, **C. Crane**
-In revision at *TMNA*
+In revision at *Topological Methods in Nonlinear Analysis*
 [arXiv](https://arxiv.org/abs/2504.06519)
 
 ---
